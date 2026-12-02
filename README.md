@@ -23,4 +23,4 @@ Create feature branches from `develop` and open pull requests targeting `develop
 
 ## Validation and limitations
 
-JavaScript syntax and local asset references were checked. Browser visual and interaction testing remains pending. The app download URL, contact channel and legal documents have not been supplied; their links show informational notices. Typography and icons approximate the supplied PDF.
+JavaScript syntax and local asset references were checked. The [TB2 evidence](https://github.com/upc-pre-202620-1acc0238-13980-Novatick/anitec-report/pull/44) records desktop navigation and keyboard checks, plus screenshots of the landing page in a mobile browser. The app download URL, contact channel and legal documents have not been supplied; their links show informational notices. Typography and icons approximate the supplied PDF.
