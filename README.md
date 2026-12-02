@@ -2,6 +2,10 @@
 
 Landing page for ANITEC, a livestock management and veterinary coordination project by Novatick.
 
+## Published site
+
+[Open the ANITEC landing page](https://upc-pre-202620-1acc0238-13980-novatick.github.io/anitec-website/).
+
 ## Run locally
 
 Open `index.html` in a browser. No package installation or build is required. Images and fonts are included in `assets/`.
